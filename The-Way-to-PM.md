@@ -1,1 +1,1 @@
-Welcome to the The-way-to-PM wiki!
+Some ideas about the product.
